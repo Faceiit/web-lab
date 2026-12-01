@@ -1,0 +1,369 @@
+.dishes-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+
+.dish-block {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    padding: 30px 40px;
+    border: 2px solid transparent;
+    border-radius: 35px;
+    background-color: white;
+    filter: drop-shadow(17px 19px 24px rgba(0, 0, 0, 0.13));
+    cursor: pointer;
+}
+
+.dish-block:hover {
+    border-color: tomato;
+}
+
+.dish-block:hover .dish-button {
+    background-color: lightgray;
+}
+
+.dish-image {
+    width: 100%;
+    border-radius: 35px;
+    margin-bottom: 15px;
+}
+
+.dish-price,
+.dish-name {
+    font-size: 20px;
+}
+
+.dish-name {
+    flex-grow: 1;
+    margin-bottom: 15px;
+}
+
+.dish-weight {
+    color: gray;
+}
+
+.dish-button {
+    margin-top: 5px;
+    padding: 10px 30px;
+    border: none;
+    border-radius: 10px;
+    background-color: #f1eee9;
+    font-family: inherit;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+@media (max-width: 800px) {
+    .dishes-list {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .block-title {
+        text-align: center;
+    }
+
+    .dishes-list {
+        grid-template-columns: 1fr;
+    }
+}
+
+.order-section {
+    margin: 15px 60px 0;
+}
+
+.order-title {
+    margin-bottom: 40px;
+    text-align: center;
+    font-size: 24px;
+}
+
+.order-form {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 80px;
+    max-width: 720px;
+    margin: 0 auto;
+}
+
+.order-column {
+    min-width: 0;
+}
+
+.order-column h3 {
+    margin-bottom: 28px;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.form-field {
+    margin-bottom: 16px;
+}
+
+.form-field > label {
+    display: block;
+    margin-bottom: 6px;
+}
+
+.form-field input,
+.form-field select,
+.form-field textarea {
+    display: block;
+    width: 100%;
+    min-height: 34px;
+    padding: 6px 8px;
+    border: 1px solid #888;
+    border-radius: 0;
+    background-color: white;
+    color: black;
+    font: inherit;
+    font-size: 14px;
+}
+
+.form-field textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+.form-choice {
+    display: flex;
+    align-items: baseline;
+    gap: 5px;
+    margin-bottom: 10px;
+}
+
+.form-choice input {
+    flex-shrink: 0;
+}
+
+.newsletter-choice {
+    font-size: 14px;
+    margin-bottom: 18px;
+}
+
+.form-hint {
+    margin-top: 6px;
+    font-size: 13px;
+    font-style: italic;
+    line-height: 1.4;
+}
+
+.delivery-options {
+    border: 0;
+    min-width: 0;
+    margin-bottom: 16px;
+}
+
+.delivery-options legend {
+    margin-bottom: 10px;
+}
+
+.form-actions {
+    display: flex;
+    gap: 6px;
+}
+
+.form-actions button {
+    flex: 1;
+    padding: 6px 10px;
+    border: 1px solid #777;
+    background-color: white;
+    color: black;
+    font: inherit;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.form-actions button:hover {
+    background-color: #f1eee9;
+}
+
+.order-form :focus-visible {
+    outline: 2px solid tomato;
+    outline-offset: 2px;
+}
+
+@media (max-width: 800px) {
+    .order-form {
+        gap: 30px;
+    }
+}
+
+@media (max-width: 600px) {
+    .order-section {
+        margin: 15px 20px 0;
+    }
+
+    .order-form {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+[hidden] {
+    display: none !important;
+}
+
+.order-item {
+    margin-bottom: 24px;
+}
+
+.order-item h4 {
+    margin: 0 0 6px;
+}
+
+#empty-order {
+    margin-bottom: 28px;
+}
+
+#order-total {
+    font-size: 24px;
+}
+
+.dish-block.selected {
+    border-color: tomato;
+}
+
+.dish-block.selected .dish-button {
+    background-color: #f1d4c9;
+}
+
+.dish-button:focus-visible {
+    outline: 2px solid tomato;
+    outline-offset: 2px;
+}
+
+
+.dish-filters {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.dish-filters button {
+    padding: 5px 10px;
+    border: none;
+    border-radius: 10px;
+    background-color: transparent;
+    color: green;
+    font: inherit;
+    cursor: pointer;
+}
+
+.dish-filters button.active {
+    background-color: #d9ead3;
+}
+
+
+
+.lunch-combos {
+    margin: 25px 0 35px;
+}
+
+.lunch-combos h2 {
+    margin-bottom: 30px;
+    text-align: center;
+    font-size: 24px;
+}
+
+.combo-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.combo {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.combo-dish {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    font-size: 16px;
+}
+
+.combo-dish img {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+}
+
+.combo-dish img:hover {
+    transform: translateY(-5px) scale(1.1);
+}
+
+.combo-dish .dessert-note {
+    font-size: 14px;
+    font-style: italic;
+}
+
+.notification-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.notification {
+    width: 400px;
+    padding: 40px;
+    border: 1px solid black;
+    background-color: white;
+    text-align: center;
+}
+
+.notification button {
+    margin-top: 25px;
+    padding: 10px 25px;
+    border: 1px solid black;
+    border-radius: 10px;
+    background-color: white;
+    color: black;
+    font: inherit;
+    cursor: pointer;
+}
+
+.notification button:hover {
+    background-color: black;
+    color: white;
+}
+
+.checkout-panel {
+    position: sticky;
+    bottom: 0;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 10px 20px;
+    background-color: rgba(255, 255, 255, 0.9);
+}
+
+.checkout-panel p {
+    font-size: 24px;
+}
+
+.checkout-panel a {
+    color: inherit;
+    text-decoration: none;
+    text-align: center;
+}
+
+.checkout-panel a[aria-disabled="true"] {
+    color: #666;
+    cursor: default;
+}
+
+#checkout-list .dish-block {
+    cursor: default;
+}

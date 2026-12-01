@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Construct — Собрать ланч</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="main.css">
+    <link rel="stylesheet" href="stack%20lunch.css">
+    <script src="dishes.js" defer></script>
+    <script src="order.js" defer></script>
+</head>
+<body>
+    <header class="header">
+        <h1 class="site-title">Food Construct</h1>
+        <nav class="menu">
+            <a href="main.html" class="menu-link">О нас</a>
+            <a href="stack%20lunch.html" class="menu-link" id="active">Собрать ланч</a>
+            <a href="checkout.html" class="menu-link">Оформить заказ</a>
+            <a href="#" class="menu-link">Заказы</a>
+            <a href="#contacts" class="menu-link">Контакты</a>
+        </nav>
+    </header>
+
+    <main class="content">
+        <noscript>Для отображения блюд и выбора заказа включите JavaScript.</noscript>
+        <section class="lunch-combos">
+            <h2>Доступные для заказа комбо</h2>
+            <div class="combo-list">
+                <div class="combo">
+                    <div class="combo-dish">
+                        <img src="images/combo-soup.png" alt="Суп">
+                        <p>Суп</p>
+                    </div>
+                    <div class="combo-dish">
+                        <img src="images/combo-main.png" alt="Главное блюдо">
+                        <p>Главное блюдо</p>
+                    </div>
+                    <div class="combo-dish">
+                        <img src="images/combo-salad.png" alt="Салат">
+                        <p>Салат</p>
+                    </div>
+                    <div class="combo-dish">
+                        <img src="images/combo-drink.png" alt="Напиток">
+                        <p>Напиток</p>
+                    </div>
+                </div>
+                <div class="combo">
+                    <div class="combo-dish">
+                        <img src="images/combo-soup.png" alt="Суп">
+                        <p>Суп</p>
+                    </div>
+                    <div class="combo-dish">
+                        <img src="images/combo-main.png" alt="Главное блюдо">
+                        <p>Главное блюдо</p>
+                    </div>
+                    <div class="combo-dish">
+                        <img src="images/combo-drink.png" alt="Напиток">
+                        <p>Напиток</p>
+                    </div>
+                </div>
+                <div class="combo">
+                    <div class="combo-dish">
+                        <img src="images/combo-soup.png" alt="Суп">
+                        <p>Суп</p>
+                    </div>
+                    <div class="combo-dish">
+                        <img src="images/combo-salad.png" alt="Салат">
+                        <p>Салат</p>
+                    </div>
+                    <div class="combo-dish">
+                        <img src="images/combo-drink.png" alt="Напиток">
+                        <p>Напиток</p>
+                    </div>
+                </div>
+                <div class="combo">
+                    <div class="combo-dish">
+                        <img src="images/combo-main.png" alt="Главное блюдо">
+                        <p>Главное блюдо</p>
+                    </div>
+                    <div class="combo-dish">
+                        <img src="images/combo-salad.png" alt="Салат">
+                        <p>Салат</p>
+                    </div>
+                    <div class="combo-dish">
+                        <img src="images/combo-drink.png" alt="Напиток">
+                        <p>Напиток</p>
+                    </div>
+                </div>
+                <div class="combo">
+                    <div class="combo-dish">
+                        <img src="images/combo-main.png" alt="Главное блюдо">
+                        <p>Главное блюдо</p>
+                    </div>
+                    <div class="combo-dish">
+                        <img src="images/combo-drink.png" alt="Напиток">
+                        <p>Напиток</p>
+                    </div>
+                </div>
+                <div class="combo">
+                    <div class="combo-dish">
+                        <img src="images/combo-dessert.png" alt="Десерт">
+                        <p>Десерт</p>
+                        <p class="dessert-note">(Можно добавить к любому заказу)</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="info-block">
+            <h2 class="block-title">Выберите суп</h2>
+            <div class="dish-filters">
+                <button type="button" data-kind="fish">рыбный</button>
+                <button type="button" data-kind="meat">мясной</button>
+                <button type="button" data-kind="veg">вегетарианский</button>
+            </div>
+            <div class="dishes-list" id="soup-list"></div>
+        </section>
+
+        <section class="info-block">
+            <h2 class="block-title">Выберите главное блюдо</h2>
+            <div class="dish-filters">
+                <button type="button" data-kind="fish">рыбное</button>
+                <button type="button" data-kind="meat">мясное</button>
+                <button type="button" data-kind="veg">вегетарианское</button>
+            </div>
+            <div class="dishes-list" id="main-list"></div>
+        </section>
+
+        <section class="info-block">
+            <h2 class="block-title">Выберите салат или стартер</h2>
+            <div class="dish-filters">
+                <button type="button" data-kind="fish">рыбный</button>
+                <button type="button" data-kind="meat">мясной</button>
+                <button type="button" data-kind="veg">вегетарианский</button>
+            </div>
+            <div class="dishes-list" id="salad-list"></div>
+        </section>
+
+        <section class="info-block">
+            <h2 class="block-title">Выберите напиток</h2>
+            <div class="dish-filters">
+                <button type="button" data-kind="cold">холодный</button>
+                <button type="button" data-kind="hot">горячий</button>
+            </div>
+            <div class="dishes-list" id="drink-list"></div>
+        </section>
+        <section class="info-block">
+            <h2 class="block-title">Выберите десерт</h2>
+            <div class="dish-filters">
+                <button type="button" data-kind="small">маленькая порция</button>
+                <button type="button" data-kind="medium">средняя порция</button>
+                <button type="button" data-kind="large">большая порция</button>
+            </div>
+            <div class="dishes-list" id="dessert-list"></div>
+        </section>
+
+    </main>
+
+
+    <aside class="checkout-panel" id="checkout-panel" hidden>
+        <p aria-live="polite">Итого: <span id="order-total">0₽</span></p>
+        <a class="dish-button" id="checkout-link" aria-disabled="true">Перейти к оформлению</a>
+    </aside>
+
+    <footer id="contacts" class="footer">
+        <p class="contacts-text">
+            Позвонить нам <a href="tel:+70000000000" class="phone-link">+7-000-000-00-00</a>
+        </p>
+    </footer>
+
+</body>
+</html>
+
+
+
